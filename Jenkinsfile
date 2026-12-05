@@ -5,8 +5,12 @@ pipeline{
    stages{
        stage(checkoout){
            steps{
-               sh git clone https://github.com/hectorcanto/pytest-samples.git
-                ls -lrt 
+               sh 
+               '''
+               git clone https://github.com/hectorcanto/pytest-samples.git
+               ls -lrt 
+               pwd
+               '''
            }
        }
        stage(pip install){
